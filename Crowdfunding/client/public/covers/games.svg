@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-games" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="55%" stop-color="#312E81" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-games)" />
+  <polygon points="400,70 520,140 520,280 400,350 280,280 280,140" fill="#134E4A" stroke="#5EEAD4" stroke-width="4" />
+  <polygon points="270,150 380,210 380,330 270,390 160,330 160,210" fill="#065F46" stroke="#34D399" stroke-width="3" opacity="0.92" />
+  <polygon points="530,150 640,210 640,330 530,390 420,330 420,210" fill="#1E3A8A" stroke="#93C5FD" stroke-width="3" opacity="0.9" />
+  <circle cx="400" cy="185" r="36" fill="#F59E0B" opacity="0.92" />
+  <path d="M385 210 L400 155 L415 210 Z" fill="#FEF3C7" />
+  <circle cx="270" cy="270" r="24" fill="#10B981" />
+  <circle cx="530" cy="270" r="24" fill="#38BDF8" />
+  <circle cx="150" cy="95" r="5" fill="#FDE68A" />
+  <circle cx="655" cy="90" r="7" fill="#A7F3D0" />
+  <circle cx="710" cy="190" r="4" fill="#FDE68A" />
+  <circle cx="110" cy="240" r="6" fill="#93C5FD" />
+</svg>
